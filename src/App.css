@@ -1,0 +1,224 @@
+/* Layout Blueprint */
+.admin-layout {
+  display: flex;
+  min-height: 100vh;
+  background-color: #f3f6f9;
+  font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* 1. Sidebar Styles */
+.sidebar-nav {
+  width: 260px;
+  background-color: #2b2e3c;
+  color: #b5b7c0;
+  display: flex;
+  flex-direction: column;
+}
+.sidebar-brand {
+  padding: 24px;
+  font-weight: bold;
+  font-size: 14px;
+  color: #ffffff;
+  border-bottom: 1px solid #373a4d;
+}
+.menu-list {
+  padding: 15px 0;
+}
+.menu-item, .sub-item {
+  padding: 12px 24px;
+  cursor: pointer;
+  font-size: 14px;
+}
+.menu-item.active {
+  background-color: #222431;
+  color: #ffffff;
+}
+.menu-group {
+  padding: 10px 0;
+}
+.group-title {
+  padding: 10px 24px;
+  display: block;
+  font-size: 12px;
+  text-transform: uppercase;
+  color: #6a6d7d;
+}
+.sub-item {
+  padding-left: 40px;
+  font-size: 13px;
+}
+
+/* Main Area Layout */
+.main-panel {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+}
+
+/* 2. Top Header */
+.top-header {
+  background-color: #ffffff;
+  padding: 15px 30px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  border-bottom: 1px solid #e2e8f0;
+}
+.breadcrumbs {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+.breadcrumbs h1 {
+  margin: 0;
+  font-size: 20px;
+  color: #333;
+}
+.breadcrumbs span {
+  font-size: 12px;
+  color: #888;
+    color: #64748b;
+  font-weight: 500;
+  text-transform: none !important; /* Forces Windows to drop any global text capitalization bugs */
+  display: block;
+}
+.admin-profile {
+  background-color: #a787b5;
+  color: #ffffff;
+  padding: 8px 16px;
+  border-radius: 4px;
+  font-weight: bold;
+  font-size: 14px;
+}
+
+/* Main Spacing */
+.dashboard-content {
+  padding: 30px;
+  display: flex;
+  flex-direction: column;
+  gap: 30px;
+}
+
+/* 3. Stat Grid: Creates 3 balanced columns that wrap neatly */
+.stats-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  gap: 20px;
+}
+.stat-card {
+  background: #f7f9f7;
+  border-radius: 8px;
+  display: flex;
+  overflow: hidden;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.02);
+  border: 1px solid #e2e8f0;
+}
+.stat-icon {
+  width: 70px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  font-size: 24px;
+  color: white;
+}
+.stat-details {
+  padding: 15px;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+.stat-label {
+  font-size: 13px;
+  color: #64748b;
+  font-weight: 500;
+}
+.stat-main {
+  display: flex;
+  justify-content: space-between;
+  align-items: flex-end;
+}
+.stat-count {
+  font-size: 28px;
+  font-weight: bold;
+  color: #1e293b;
+  line-height: 1;
+}
+.stat-subtext {
+  font-size: 11px;
+  color: #94a3b8;
+}
+
+/* 4. Table Structure Box */
+.table-card {
+  background: #dedbdb;
+  border-radius: 8px;
+  border: 1px solid #e2e8f0;
+  box-shadow: 0 4px 6px rgba(197, 199, 236, 0.02);
+  padding: 20px;
+}
+.table-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+}
+.table-header h3 {
+  margin: 0;
+  color: #334155;
+}
+.time-filter {
+  padding: 6px 12px;
+  border: 1px solid #cbd5e1;
+  border-radius: 4px;
+  color: #475569;
+}
+.table-wrapper {
+  overflow-x: auto;
+}
+.data-table {
+  width: 100%;
+  border-collapse: collapse;
+  text-align: left;
+  font-size: 14px;
+}
+.data-table th {
+  background-color: #f8fafc;
+  color: #64748b;
+  padding: 14px;
+  font-weight: 600;
+  border-bottom: 2px solid #e2e8f0;
+}
+.data-table td {
+  padding: 14px;
+  border-bottom: 1px solid #edf2f7;
+  color: #334155;
+}
+.emp-link {
+  color: #3182ce;
+  cursor: pointer;
+}
+
+/* Component Badges and Action buttons */
+.badge {
+  padding: 4px 8px;
+  border-radius: 4px;
+  font-size: 12px;
+  font-weight: 500;
+}
+.badge.approved { background-color: #b5ded6; color: #319795; }
+.badge.pending { background-color: #ffedcc; color: #4f3d17; }
+.badge.rejected { background-color: #e5baba; color: #5d3030; }
+
+.btn-details {
+  background-color: #4a5568;
+  color: white;
+  border: none;
+  padding: 6px 12px;
+  border-radius: 4px;
+  cursor: pointer;
+  font-size: 13px;
+}
+.btn-details:hover {
+  background-color: #2d3748;
+}
