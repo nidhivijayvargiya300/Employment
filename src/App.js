@@ -11,26 +11,22 @@ import DepartmentSection from "./components/DepartmentSection";
 function App() {
   const [currentScreen, setCurrentScreen] = useState('dashboard');
 
-  // 🎯 Initial Mock Data Seed (Only used the very first time the app loads)
-  const initialMockData = [
+    const initialMockData = [
     { id: 1, empId: "ASTR012447", name: "Will Williams", type: "Casual Leave (1 Day)", status: "Approved", date: "2026-10-09 to 2026-10-09" },
     { id: 2, empId: "ASTR000084", name: "Jennifer Foltz", type: "Medical Leave (1 Day)", status: "Pending", date: "2026-10-08 to 2026-10-08" },
     { id: 3, empId: "ASTR002996", name: "Carol Reed", type: "Maternity Leave (1 Day)", status: "Rejected", date: "2026-10-05 to 2026-10-05" }
   ];
 
-  // 🎯 Lazy state initialization: Reads from localStorage right when the page hits the browser
-  const [leaves, setLeaves] = useState(() => {
+    const [leaves, setLeaves] = useState(() => {
     const savedLeaves = localStorage.getItem("employee_leaves");
     return savedLeaves ? JSON.parse(savedLeaves) : initialMockData;
   });
 
-  // 🎯 Synchronize data array mutations out to LocalStorage seamlessly whenever "leaves" updates
-  useEffect(() => {
+    useEffect(() => {
     localStorage.setItem("employee_leaves", JSON.stringify(leaves));
   }, [leaves]);
 
-  // Action Handler 1: Update request status dynamically
-  const updateStatus = (id, newStatus) => {
+    const updateStatus = (id, newStatus) => {
     setLeaves(prevLeaves =>
       prevLeaves.map(leave =>
         leave.id === id ? { ...leave, status: newStatus } : leave
@@ -38,13 +34,11 @@ function App() {
     );
   };
 
-  // Action Handler 2: Delete a record row cleanly
-  const deleteLeave = (id) => {
+    const deleteLeave = (id) => {
     setLeaves(prevLeaves => prevLeaves.filter(leave => leave.id !== id));
   };
 
-  // Derived calculation metrics (automatically recalculates on array mutation)
-  const totalRequests = leaves.length;
+    const totalRequests = leaves.length;
   const approvedCount = leaves.filter(l => l.status === "Approved").length;
   const rejectedCount = leaves.filter(l => l.status === "Rejected").length;
   const pendingCount = leaves.filter(l => l.status === "Pending").length;
@@ -56,8 +50,7 @@ function App() {
           <>
         
         
-            {/* Stat Cards Row */}
-            <section className="stats-grid">
+                        <section className="stats-grid">
               <div className="stat-card">
                 <div className="stat-icon" style={{ backgroundColor: "#3f51b5" }}>💼</div>
                 <div className="stat-details">
@@ -81,8 +74,7 @@ function App() {
               </div>
             </section>
 
-            {/* Pie Chart Card */}
-            <section className="table-card">
+                        <section className="table-card">
               <LeaveChart leaves={leaves} />
             </section>
           </>
@@ -111,8 +103,7 @@ function App() {
   return (
     <div className="admin-layout">
       
-      {/* LEFT SIDEBAR NAVIGATION */}
-      <aside className="sidebar-nav">
+            <aside className="sidebar-nav">
         <div className="sidebar-brand">EMPLOYEE LEAVE MANAGEMENT</div>
         <nav className="menu-list">
           <div 
@@ -131,8 +122,7 @@ function App() {
             className={`menu-item ${['history', 'pending', 'approved', 'rejected'].includes(currentScreen) ? 'active' : ''}`}
             onClick={() => setCurrentScreen('history')}
           >
-            {/* Update your old Department Section menu row to look exactly like this */}
-
+            
 
             📂 Leave History
           </div>
@@ -167,15 +157,13 @@ function App() {
         </nav>
       </aside>
 
-      {/* RIGHT WORKSPACE */}
-      <div className="main-panel">
+            <div className="main-panel">
         <header className="top-header">
           <div className="breadcrumbs">
             <h1 style={{ margin: 0 }}>
               {currentScreen === 'dashboard' ? 'Dashboard' : currentScreen.replace('-', ' ')}
             </h1>
-            {/* 🎯 FIX: Formatted string text output replacing the greeting placeholder */}
-            <span>
+                        <span>
               {currentScreen === 'dashboard' ? "Home / Admin's Dashboard" : `Home / ${currentScreen.replace('-', ' ')}`}
             </span>
           </div>

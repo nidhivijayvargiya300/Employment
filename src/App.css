@@ -1,4 +1,3 @@
-/* Layout Blueprint */
 .admin-layout {
   display: flex;
   min-height: 100vh;
@@ -6,7 +5,6 @@
   font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
 }
 
-/* 1. Sidebar Styles */
 .sidebar-nav {
   width: 260px;
   background-color: #2b2e3c;
@@ -48,14 +46,12 @@
   font-size: 13px;
 }
 
-/* Main Area Layout */
 .main-panel {
   flex: 1;
   display: flex;
   flex-direction: column;
 }
 
-/* 2. Top Header */
 .top-header {
   background-color: #ffffff;
   padding: 15px 30px;
@@ -79,8 +75,7 @@
   color: #888;
     color: #64748b;
   font-weight: 500;
-  text-transform: none !important; /* Forces Windows to drop any global text capitalization bugs */
-  display: block;
+  text-transform: none !important;   display: block;
 }
 .admin-profile {
   background-color: #a787b5;
@@ -91,7 +86,6 @@
   font-size: 14px;
 }
 
-/* Main Spacing */
 .dashboard-content {
   padding: 30px;
   display: flex;
@@ -99,7 +93,6 @@
   gap: 30px;
 }
 
-/* 3. Stat Grid: Creates 3 balanced columns that wrap neatly */
 .stats-grid {
   display: grid;
   grid-template-columns: repeat(3, 1fr);
@@ -149,7 +142,6 @@
   color: #94a3b8;
 }
 
-/* 4. Table Structure Box */
 .table-card {
   background: #dedbdb;
   border-radius: 8px;
@@ -199,7 +191,6 @@
   cursor: pointer;
 }
 
-/* Component Badges and Action buttons */
 .badge {
   padding: 4px 8px;
   border-radius: 4px;

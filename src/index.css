@@ -82,8 +82,7 @@ td button:last-child {
   .chart-card {
     display: flex;
   flex-direction: column;
-  align-items: center; /* Horizontally centers the h2 and the PieChart */
-  justify-content: center;
+  align-items: center;   justify-content: center;
   text-align: center;
   width: 100%;
   }
@@ -148,41 +147,33 @@ td button:last-child {
 .chart-card h2 {
   margin-bottom: 15px;
 }
-/* 1. Style the navbar bar container */
 .navbar {
   display: flex;
   justify-content: space-between;
   align-items: center;
-  background-color: #ff6b6b; /* Matches your current pink/coral navbar background */
-  padding: 15px 40px;
+  background-color: #ff6b6b;   padding: 15px 40px;
   box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
 }
 
-/* 2. Style the main logo text on the left */
 .logo {
   font-size: 20px;
   font-weight: bold;
   color: white;
 }
 
-/* 3. Add layout spacing to the links container on the right */
 .nav-links {
   display: flex;
-  gap: 25px; /* Creates clean spacing between each link item */
-}
+  gap: 25px; }
 
-/* 4. Style each navigation link link element */
 .nav-links a {
   color: rgba(255, 255, 255, 0.85);
-  text-decoration: none; /* Removes the ugly default underline */
-  font-size: 16px;
+  text-decoration: none;   font-size: 16px;
   font-weight: 500;
   padding: 6px 12px;
   border-radius: 4px;
   transition: all 0.2s ease-in-out;
 }
 
-/* 5. Add a smooth hover block effect */
 .nav-links a:hover {
   color: white;
   background-color: rgba(255, 255, 255, 0.15);
