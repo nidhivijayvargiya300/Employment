@@ -11,8 +11,7 @@ function LeaveForm({ leaves, setLeaves, setCurrentScreen }) {
   const handleSubmit = (e) => {
     e.preventDefault();
 
-    // 🎯 Logic: Calculate the dynamic day difference
-    const start = new Date(startDate);
+        const start = new Date(startDate);
     const end = new Date(endDate);
     const timeDiff = end.getTime() - start.getTime();
     
