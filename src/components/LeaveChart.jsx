@@ -2,8 +2,7 @@ import React from 'react';
 import { PieChart, Pie, Cell, Tooltip, Legend } from "recharts";
 
 function LeaveChart({ leaves = [] }) {
-  // Main Pie Chart Data Calculation (Left Side)
-  const data = [
+    const data = [
     { name: "Approved", value: leaves.filter((l) => l.status === "Approved").length },
     { name: "Rejected", value: leaves.filter((l) => l.status === "Rejected" || l.status === "Declined").length },
     { name: "Pending", value: leaves.filter((l) => l.status === "Pending").length },
